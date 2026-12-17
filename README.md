@@ -1,6 +1,6 @@
 # Yemisi Alabi — Portfolio
 
-Static site with HTML, CSS, JavaScript, portrait, and local fonts. Font licenses are included alongside the fonts.
+This is a one-page static sit of my portfolio built with AI and with HTML, CSS, JavaScript, portrait, and local fonts. Font licenses are included alongside the fonts.
 
 ## Preview
 
