@@ -520,3 +520,11 @@ section.practice{padding:0 0 var(--rhythm)}
  #research .publication h3{grid-column:1/-1}
  #research .publication>span:last-child{grid-area:1/2}
 }
+
+/* About: keep the final two credential markers neutral. */
+@media (hover: hover) {
+  .career > li:nth-last-child(n+3):hover::before { background-color: var(--accent); }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .career > li:nth-last-child(n+3)::before { transition: background-color 180ms ease; }
+}
