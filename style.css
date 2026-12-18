@@ -137,7 +137,7 @@ blockquote{padding:22px 28px;font:italic 500 23px/1.4 'Cormorant Garamond',Georg
 #toolkit{background:#f8f4f6}
 .writehead,.essays,.degree{display:grid;gap:22px}
 .writehead{grid-template-columns:1fr auto;align-items:center;margin-bottom:34px}
-.writehead h2,#credentials h2{font-size:clamp(27.2px,2.55vw,39.1px);line-height:1.12;letter-spacing:-.022em;margin:14px 0 0}
+.writehead h2,:is(#credentials,#research) h2{font-size:clamp(27.2px,2.55vw,39.1px);line-height:1.12;letter-spacing:-.022em;margin:14px 0 0}
 #writing h2{max-width:920px;font-size:clamp(24.65px,2.125vw,34px)}
 .essays{grid-template-columns:repeat(4,1fr);gap:16px}
 .essay{display:flex;flex-direction:column;border:1px solid var(--rule);padding:0 20px 20px;border-top:3px solid #d0bfca;transition:.23s}
@@ -151,7 +151,7 @@ blockquote{padding:22px 28px;font:italic 500 23px/1.4 'Cormorant Garamond',Georg
 .essay>span{align-self:flex-start;padding:0;color:var(--accent);border-bottom:1px solid;font-size:14px;margin-top:auto}
 
 @keyframes moveTools{to{transform:translateX(-100%)}}
-#credentials h2{margin-bottom:40px}
+:is(#credentials,#research) h2{margin-bottom:40px}
 .degree{grid-template-columns:24% 1fr;align-items:center;padding:25px 0;border-top:1px solid var(--rule);font:13px/1.5 'DM Mono',monospace;color:#62555e}
 .degree small{display:block;color:var(--accent);font:italic 500 19px/1.15 'Cormorant Garamond',Georgia,serif;margin-top:4px}
 .degree h3{font-size:18px;margin:0;color:var(--ink)}
@@ -208,9 +208,9 @@ section.practice{background:white}
 #contact address a{display:grid;grid-template-columns:29% 1fr;align-items:baseline;overflow-wrap:anywhere}
 #contact address a:hover{color:var(--rose)}
 .contact-action{display:flex;justify-content:center;align-items:center;gap:.45em;border:1px solid #a59aa4;height:clamp(49px,3.9vw,72px);text-transform:uppercase;font-weight:600;letter-spacing:.12em;font-size:clamp(12px,.94vw,17px);transition:.2s}
-.contact-action:first-of-type{background:#f4eef3;color:#211923;border-color:transparent;margin-bottom:clamp(13px,1.05vw,20px)}
+address + .contact-action{background:#f4eef3;color:#211923;border-color:transparent;margin-bottom:clamp(13px,1.05vw,20px)}
 .contact-action span{font-size:.8em}
-#contact .contact-action:hover{background:var(--rose);color:#211923}
+#contact .contact-action[href]:hover{background:var(--rose);color:#211923}
 .signature{display:flex;justify-content:space-between;color:#bfb4bf;border-top:1px solid #ffffff26;margin-top:clamp(68px,7.6vw,140px);padding-top:clamp(23px,1.95vw,36px)}
 .monogram{position:absolute;z-index:-1;pointer-events:none;user-select:none;right:.03em;bottom:-.15em;color:#f8d1eb0b;font:400 min(19vw,350px)/1 'Cormorant Garamond',serif;letter-spacing:.045em}
 @media(max-width:1200px){
@@ -294,8 +294,8 @@ details{padding:15px 0 8px}
 .art{margin:0 -15px 16px;padding:20px 12px 10px;font-size:10px}
 .art svg{width:64px;margin-bottom:15px}
 #toolkit,#credentials{padding-block:calc(var(--rhythm)*.85)}
-#toolkit h2,#credentials h2{font-size:clamp(27px,2.3vw,35.5px)}
-#credentials h2{margin-bottom:28px}
+#toolkit h2,:is(#credentials,#research) h2{font-size:clamp(27px,2.3vw,35.5px)}
+:is(#credentials,#research) h2{margin-bottom:28px}
 #toolkit .writehead{margin-bottom:20px}
 .window span{width:126.5px;height:105px;font-size:12px;gap:8px;margin-inline:7px}
 .window svg{width:36.5px;height:36.5px}
@@ -309,7 +309,7 @@ details{padding:15px 0 8px}
 #contact address{font-size:clamp(14px,1.07vw,16px);gap:10px;margin-bottom:21px;font-weight:400}
 .contact-links{margin-bottom:0}
 .contact-action{height:46px;font-size:12px;font-weight:500}
-.contact-action:first-of-type{margin-bottom:11px}
+address + .contact-action{margin-bottom:11px}
 .signature{margin-top:calc(var(--rhythm)*.85);padding-top:18px}
 .monogram{font-size:min(17.12vw,305px)}
 @media(max-width:1200px){
@@ -403,7 +403,7 @@ section.practice{padding:0 0 var(--rhythm)}
  .career li:before{inset:19px auto 19px 0;width:4px}
  .availability,.career small{font-size:12px;line-height:16px}
  .availability{margin-top:34px;padding-top:23px}
- main #work h2,#experience h2,#services h2,main #writing h2,main #toolkit h2,main #credentials h2{font-size:46px;line-height:54px;letter-spacing:-.7px}
+ main #work h2,#experience h2,#services h2,main #writing h2,main #toolkit h2,main :is(#credentials,#research) h2{font-size:46px;line-height:54px;letter-spacing:-.7px}
  #work h2,#experience h2,#services h2{margin:18px 0 42px}
  #filters{margin-bottom:40px}
  #filters button{font-size:12px;padding:14px 24px}
@@ -462,7 +462,7 @@ section.practice{padding:0 0 var(--rhythm)}
  .intro h1{font-size:40px;line-height:45px}
  #pov p,#about p,.split p,body{font-size:16px;line-height:27px}
  #pov h2{font-size:29px}
- #about h2,#work h2,#writing h2,#experience h2,#services h2,#credentials h2,#toolkit h2{font-size:34px;line-height:39px}
+ #about h2,#work h2,#writing h2,#experience h2,#services h2,:is(#credentials,#research) h2,#toolkit h2{font-size:34px;line-height:39px}
 }
 @media(max-width:760px){
  .intro h1{font-size:clamp(34px,9.8vw,46px);line-height:1.12}
@@ -508,3 +508,15 @@ section.practice{padding:0 0 var(--rhythm)}
 #services summary{display:flex;align-items:baseline;justify-content:space-between;gap:1em}
 #services summary::after{flex:none}
 #services details p b{font-weight:600;color:var(--accent)}
+
+#contact button.contact-action{width:100%;cursor:default;opacity:.78}
+#research{background:var(--bg);padding-block:calc(var(--rhythm)*.85)}
+#research .publication{display:grid;grid-template-columns:24% 1fr auto;align-items:center;gap:22px;padding-block:24px;border-block:1px solid var(--rule)}
+#research .publication h3{font:500 clamp(17px,1.4vw,21px)/1.45 'DM Sans',sans-serif;margin:0;text-wrap:pretty}
+.publication>span:last-child{color:var(--accent);font-size:23px}
+.publication:is(:hover,:focus-visible) h3{color:var(--accent);text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:760px){
+ #research .publication{grid-template-columns:1fr auto;gap:8px}
+ #research .publication h3{grid-column:1/-1}
+ #research .publication>span:last-child{grid-area:1/2}
+}
