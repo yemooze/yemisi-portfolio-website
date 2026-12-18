@@ -19,7 +19,7 @@ nav{gap:calc(38 * var(--unit))}
 nav a{font-size:max(10px,calc(12 * var(--unit)));font-weight:400;color:#332d2e;padding:5px 0;border-bottom:1px solid transparent}
 nav a:hover,nav a.active{border-color:var(--accent)}
 #home{grid-template-columns:1fr 1fr}
-.photo{background:url(portrait.webp) 97.8% 60% / 235.4% auto no-repeat;aspect-ratio:4/5;width:100%;border-left:1px solid #d2caca}
+.photo{background:url(portrait.webp) center top / cover no-repeat;aspect-ratio:4/5;width:100%;border-left:1px solid #d2caca}
 .intro{padding:48px min(6vw,89px)}
 .intro .label{font:400 calc(12 * var(--unit))/1.4 'DM Mono',monospace;color:#706669;gap:calc(14 * var(--unit))}
 .intro .label:before{width:calc(29 * var(--unit));opacity:.45}
@@ -37,7 +37,7 @@ h1{font-size:min(3.2636vw,54.12px);font-weight:400;letter-spacing:-.015em;line-h
 h1{font-size:min(8.2vw,42.64px);margin:23px 0 20px}.intro p{font-size:15px}
 .tags{gap:6px;margin-top:22px}.tags span{font-size:9px;padding:5px 7px}
 .actions{margin-top:24px;gap:10px}.actions .btn{font-size:10px;width:140px;height:42px}
-.photo{height:112vw;aspect-ratio:auto;background-position:97.8% 35%;border:0}nav a{font-size:12px}nav{gap:9px}}
+.photo{height:112vw;aspect-ratio:auto;border:0}nav a{font-size:12px}nav{gap:9px}}
 .tags span:nth-child(6){color:#2425ac;border-color:#504949}
 .tags span:nth-child(7){color:#423b39}
 .tags span:nth-child(8){color:#af3558}
