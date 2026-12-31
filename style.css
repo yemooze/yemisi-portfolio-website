@@ -212,7 +212,8 @@ address + .contact-action{background:#f4eef3;color:#211923;border-color:transpar
 .contact-action span{font-size:.8em}
 #contact .contact-action[href]:hover{background:var(--rose);color:#211923}
 .signature{display:flex;justify-content:space-between;color:#bfb4bf;border-top:1px solid #ffffff26;margin-top:clamp(68px,7.6vw,140px);padding-top:clamp(23px,1.95vw,36px)}
-.monogram{position:absolute;z-index:-1;pointer-events:none;user-select:none;right:.03em;bottom:-.15em;color:#f8d1eb0b;font:400 min(19vw,350px)/1 'Cormorant Garamond',serif;letter-spacing:.045em}
+.monogram{position:absolute;z-index:-1;pointer-events:none;user-select:none;left:calc(.05*var(--mark));bottom:24px;width:var(--mark);--mark:min(26vw,468px)}
+.monogram svg{display:block;width:100%;height:auto;fill:rgba(252,243,233,.05)}
 @media(max-width:1200px){
  #contact{padding-inline:7%}
  .contact-grid{grid-template-columns:52% 39%}
@@ -224,7 +225,6 @@ address + .contact-action{background:#f4eef3;color:#211923;border-color:transpar
  .contact-links{max-width:480px;margin:0}
  #contact address a{grid-template-columns:max(82px,29%) 1fr}
  .signature{flex-wrap:wrap;gap:10px;margin-top:50px}
- .monogram{font-size:34vw}
 }
 
 .label{font-family:'DM Mono',monospace;font-weight:400}
@@ -311,7 +311,6 @@ details{padding:15px 0 8px}
 .contact-action{height:46px;font-size:12px;font-weight:500}
 address + .contact-action{margin-bottom:11px}
 .signature{margin-top:calc(var(--rhythm)*.85);padding-top:18px}
-.monogram{font-size:min(17.12vw,305px)}
 @media(max-width:1200px){
  :root{--measure:9%}
  .tags,.actions{margin-top:21.5px}
@@ -330,7 +329,7 @@ address + .contact-action{margin-bottom:11px}
  #contact-heading{font-size:clamp(37.5px,8.56vw,51.5px)}
  .contact-grid{grid-template-columns:1fr}
  .contact-links{max-width:438.5px}
- .monogram{font-size:29.96vw}
+ .monogram{--mark:max(min(46vw,184px),calc(130vw - 727px));left:12px;bottom:14px}
 }
 @media(max-width:800px){
  #filters button{font-size:clamp(8.5px,2.25vw,10.5px);padding:9px 2px;min-height:42px}
@@ -528,3 +527,12 @@ section.practice{padding:0 0 var(--rhythm)}
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .career > li:nth-last-child(n+3)::before { transition: background-color 180ms ease; }
 }
+
+/* Frosted navigation bar. Opaque unless the browser supports backdrop blur. */
+header{background:#fffdfb;border-bottom-color:rgba(112,48,95,.18);box-shadow:0 4px 20px rgba(33,25,35,.05)}
+@supports ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
+ header{background:rgba(255,253,251,.78);-webkit-backdrop-filter:blur(20px) saturate(140%);backdrop-filter:blur(20px) saturate(140%)}
+}
+
+/* Slightly rounded calls to action. */
+.btn,.contact-action{border-radius:6px}
